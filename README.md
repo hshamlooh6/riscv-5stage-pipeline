@@ -1,6 +1,6 @@
 # 5-Stage Pipelined 64-bit RISC-V Processor (VHDL)
 
-[![Simulate](https://github.com/OWNER/REPO/actions/workflows/simulate.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/simulate.yml)
+[![Simulate](https://github.com/hshamlooh6/riscv-5stage-pipeline/actions/workflows/simulate.yml/badge.svg)](https://github.com/hshamlooh6/riscv-5stage-pipeline/actions/workflows/simulate.yml)
 
 A 64-bit RISC-V processor with a classic 5-stage pipeline (IF, ID, EX, MEM, WB), written in VHDL.
 Built as the course project for **Computer Architecture I (ITCE 364)** at the University of Bahrain.
