@@ -150,7 +150,6 @@ RESULT: PASS
 
 ## Team
 
- Name 
 Ali Ismaeel
 
 Mohmood Abdulghani
