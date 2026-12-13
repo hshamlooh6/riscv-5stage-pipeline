@@ -150,10 +150,10 @@ RESULT: PASS
 
 ## Team
 
-| Name | What they built |
+| Name |
 |---|---|
-| Ali Ismaeel | TODO |
-| Mohmood Abdulghani | TODO |
-| Hussain Ali Merza Shamlooh | TODO |
+| Ali Ismaeel |
+| Mohmood Abdulghani |
+| Hussain Ali Merza Shamlooh |
 
 Instructor: Dr. Jalal Khlaifat, Department of Computer Engineering, College of Information Technology, University of Bahrain.
